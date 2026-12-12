@@ -19,8 +19,8 @@
 
 ```typescript
 const vinduKumar = {
-  title: "Java Developer",
-  stack: ["Java", "SQL", "Spring Boot", "DSA"],
+  title: "Python Developer",
+  stack: ["Python-Django", "SQL", "Java", "DSA"],
   launchedProjects: ["Bank Management System"],
   certifications: [],
   status: "Actively learning & building",
@@ -38,8 +38,8 @@ const vinduKumar = {
 
 | Layer     | Technology  |
 |-----------|-------------|
-| Language  | Java        |
-| Framework | Spring Boot |
+| Language  | Python       |
+| Framework | Django |
 | Database  | SQL         |
 | Core Logic| DSA         |
 
